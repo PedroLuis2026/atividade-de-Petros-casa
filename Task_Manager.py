@@ -28,7 +28,7 @@ while True:
     if resposta == "1":
         nome = input("Digite um nome: ")
         if nome.strip():
-            tabela_nome.append(nome)
+            tabela_nome.append(nome.title())
             print(f"{verde}Nome Registrado{reset}")
             sleep(2)
         else:    
@@ -56,8 +56,11 @@ while True:
                 if status_horarios[indice] == "Livre":
                     nome_reserva = tabela_nome
                     nome_reserva = input(f"Nome para o horário das {tabela_horarios[indice]}: ")
-                    status_horarios[indice] = nome_reserva
-                    print(f"{verde}Horário marcado com sucesso!{reset}")
+                    if nome_reserva not in tabela_nome:
+                        print(f"{vermelho}Nome não registrado.{reset}")
+                    else:
+                        status_horarios[indice] = nome_reserva
+                        print(f"{verde}Horário marcado com sucesso!{reset}")
                 else:
                     print(f"{vermelho}Este horário já está ocupado por {status_horarios[indice]}{reset}")
             else:

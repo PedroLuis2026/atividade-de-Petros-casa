@@ -1,0 +1,104 @@
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 0     
+Opção inexistente
+
+
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 1
+==============================
+Digite um nome:
+Nome inválido!
+
+
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 1
+==============================
+Digite um nome: Pedro
+Nome Registrado
+
+
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 2
+==============================
+=====HORÁRIOS DISPONIVEIS=====
+1. 7:00 -> Livre
+2. 8:00 -> Livre
+3. 9:00 -> Livre
+4. 10:00 -> Livre
+5. 11:00 -> Livre
+6. 13:00 -> Livre
+7. 14:00 -> Livre
+8. 15:00 -> Livre
+9. 16:00 -> Livre
+
+
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 5
+==============================
+Até mais, volte sempre!
+
+
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 4
+==============================
+Digite qual dos horários você quer marcar: 9
+Nome para o horário das 16:00: Pedro
+Horário marcado com sucesso!
+
+
+=========ATENDIMENTO==========
+1 - Listar nomes
+2 - Horários
+3 - Nomes listados
+4 - Horários marcados
+5 - Sair
+==============================
+Digite entre as opções: 2
+==============================
+=====HORÁRIOS DISPONIVEIS=====
+1. 7:00 -> Livre
+2. 8:00 -> Livre
+3. 9:00 -> Livre
+4. 10:00 -> Livre
+5. 11:00 -> Livre
+6. 13:00 -> Livre
+7. 14:00 -> Livre
+8. 15:00 -> Livre
+9. 16:00 -> Pedro
+
